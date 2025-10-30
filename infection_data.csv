@@ -1,0 +1,10 @@
+Date,Region,Infection_Type,Daily_Cases,Growth_Rate,Humidity,PRI_Score
+2025-10-20,Kerala,Chikungunya,320,0.45,78,65
+2025-10-21,Kerala,Chikungunya,470,0.47,80,72
+2025-10-22,Kerala,Chikungunya,610,0.3,82,78
+2025-10-20,Tamil Nadu,Chikungunya,210,0.38,75,58
+2025-10-21,Tamil Nadu,Chikungunya,290,0.38,76,60
+2025-10-22,Tamil Nadu,Chikungunya,400,0.38,78,66
+2025-10-20,Delhi,Flu,55,0.1,45,32
+2025-10-21,Delhi,Flu,92,0.67,48,54
+2025-10-22,Delhi,Flu,130,0.41,51,70
